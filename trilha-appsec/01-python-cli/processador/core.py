@@ -1,0 +1,1 @@
+# CÓDIGO VULNERÁVEL DE PROPÓSITO - uso educacional

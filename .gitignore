@@ -18,3 +18,16 @@ entrada/
 .vscode/
 .idea/
 .DS_Store
+
+# Segredos e credenciais
+.env
+.env.*
+*.pem
+*.key
+
+# Build e testes
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/  
